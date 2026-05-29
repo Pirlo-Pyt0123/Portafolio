@@ -12,7 +12,7 @@ const projects = [
     gradient: "from-red-900/20 via-orange-900/10 to-transparent",
     glowColor: "group-hover:shadow-red-500/10",
     accent: "#FF2D20",
-    emoji: "🎬",
+    emoji: "",
   },
   {
     name: "RaquetaFrontón",
@@ -25,7 +25,7 @@ const projects = [
     gradient: "from-teal-900/20 via-cyan-900/10 to-transparent",
     glowColor: "group-hover:shadow-teal-500/10",
     accent: "#14b8a6",
-    emoji: "🏸",
+    emoji: "",
   },
 ];
 
