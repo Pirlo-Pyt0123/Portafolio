@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { GoogleAnalytics } from "@next/third-parties/google";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -31,6 +32,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-[#0a0a0f] text-slate-100">
         {children}
       </body>
+      <GoogleAnalytics gaId="G-9BLLFJ5VS7" />
     </html>
   );
 }
